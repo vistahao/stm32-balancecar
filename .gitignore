@@ -1,0 +1,18 @@
+# Keil build output
+Objects/
+Listings/
+
+# Keil user-specific UI/layout files
+*.uvguix.*
+
+# Keil temporary/user options
+*.uvoptx
+
+# OS/editor temporary files
+Thumbs.db
+.DS_Store
+
+# Backup / temporary files
+*.bak
+*.tmp
+*~
