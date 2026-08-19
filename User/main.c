@@ -38,7 +38,8 @@ float Angle;
 
 uint8_t KeyNum, RunFlag = 0;
 int16_t LeftPWM, RightPWM;
-int16_t AvePWM, DifPWM;	
+int16_t AvePWM;
+float DifPWM;	
 
 float LeftSpeed, RightSpeed;
 float AveSpeed, DifSpeed;
